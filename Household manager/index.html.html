@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Household Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Household Management</h1>
+    <p>Notices · Payments · Maintenance</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Notices</h2>
+      <p>View and acknowledge house notices.</p>
+      <button id="btnNotices">Open</button>
+    </div>
+
+    <div class="card">
+      <h2>Payments</h2>
+      <p>Track rent and utilities.</p>
+      <button id="btnPayments">View</button>
+    </div>
+
+    <div class="card">
+      <h2>Maintenance</h2>
+      <p>Submit repair requests.</p>
+      <button id="btnMaintenance">Request</button>
+    </div>
+  </main>
+
+  <section id="screenNotices" style="display:none;">
+    <h2>House Notices</h2>
+    <p>No notices posted yet.</p>
+    <button onclick="goHome()">⬅ Back</button>
+  </section>
+
+  <section id="screenPayments" style="display:none;">
+    <h2>Payments</h2>
+    <p>Rent and utility tracking coming soon.</p>
+    <button onclick="goHome()">⬅ Back</button>
+  </section>
+
+  <section id="screenMaintenance" style="display:none;">
+    <h2>Maintenance Requests</h2>
+    <p>Submit a repair request.</p>
+    <button onclick="goHome()">⬅ Back</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
